@@ -1,0 +1,307 @@
+<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Apex Coach</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Rajdhani:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel=stylesheet>
+<style>
+:root{--bg:#0a0a0f;--red:#e8001d;--gold:#f5c518;--text:#f5f5f7;--muted:rgba(245,245,247,.72)}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;background:var(--bg)}body{background:var(--bg);color:var(--text);font-family:Rajdhani,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px);background-size:100% 4px;animation:scan 4s linear infinite}@keyframes scan{to{background-position:0 28px}}h1,h2,h3,.logo,.nav a{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase}p{color:var(--muted);line-height:1.6}.nav{position:fixed;top:0;left:0;right:0;z-index:30;height:74px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:rgba(10,10,15,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(232,0,29,.25)}.logo{font-size:1.75rem;font-weight:900;color:#fff;text-decoration:none;text-shadow:0 0 18px rgba(232,0,29,.55)}.logo span{color:var(--red)}.links{display:flex;gap:22px;align-items:center}.links a,.lang{color:#fff;text-decoration:none;font-weight:800;background:none;border:0;font:800 1rem Rajdhani}.links a:hover,.lang{color:var(--gold)}.hamb{display:none;background:rgba(245,197,24,.08);border:1px solid rgba(245,197,24,.45);color:var(--gold);border-radius:10px;padding:8px 12px;font-size:1.4rem}section{position:relative;overflow:visible;clip-path:none!important;margin:0!important;padding:110px clamp(20px,6vw,92px)}.container{max-width:1180px;margin:auto;position:relative;z-index:5;width:100%}.grid{display:grid;gap:28px}.g2{grid-template-columns:repeat(2,1fr);align-items:center}.g4{grid-template-columns:repeat(4,1fr)}.label{display:block;margin-bottom:14px;color:var(--red);font-family:"Share Tech Mono";letter-spacing:.14em;text-transform:uppercase;text-shadow:0 0 14px rgba(232,0,29,.5)}.title{font-size:clamp(2.8rem,7vw,6.4rem);line-height:.86;margin-bottom:22px}.btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;border:1px solid rgba(232,0,29,.7);background:linear-gradient(135deg,var(--red),#72000e);color:#fff;font-weight:900;text-transform:uppercase;text-decoration:none;transition:.2s}.btn.alt{background:rgba(255,255,255,.04);border-color:rgba(245,197,24,.5)}.btn:hover{transform:translateY(-4px);box-shadow:0 16px 42px rgba(232,0,29,.45)}
+.hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;padding:112px 20px 96px;background:#050507;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(5,5,8,.08),rgba(5,5,8,.92)),url("https://motorsportgames.com/wp-content/uploads/2025/02/1920x1080Feb-update-1.jpg") center/cover;filter:brightness(.55) contrast(1.2);transform:scale(1.04);animation:ken 12s ease-in-out infinite alternate}@keyframes ken{to{transform:scale(1.12) translateX(-1.5%)}}.hero:after{content:"";position:absolute;left:50%;bottom:14%;width:min(850px,90vw);height:150px;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(232,0,29,.45),transparent 65%);filter:blur(24px);animation:pulse 1.7s infinite alternate}@keyframes pulse{to{opacity:.55;transform:translateX(-50%) scaleX(1.12)}}.road{position:absolute;left:50%;bottom:-10%;width:120vw;height:42vh;transform:translateX(-50%) perspective(500px) rotateX(62deg);background:repeating-linear-gradient(90deg,transparent 0 70px,rgba(245,197,24,.3) 72px 76px,transparent 78px 140px),linear-gradient(90deg,transparent 47%,rgba(232,0,29,.55) 49%,rgba(245,197,24,.55) 50%,rgba(232,0,29,.55) 51%,transparent 53%);opacity:.52;animation:road 1s linear infinite}@keyframes road{to{background-position:0 180px,0 0}}.speed{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 110px,rgba(255,255,255,.05) 115px 117px);animation:speed .8s linear infinite;opacity:.5}@keyframes speed{to{transform:translateX(-120px)}}.hero-content{position:relative;z-index:5;max-width:1080px;animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px)}}.hero h1{font-size:clamp(4rem,14vw,13rem);line-height:.76;font-weight:900;margin:10px 0 24px;text-shadow:0 0 42px rgba(232,0,29,.6),0 10px 0 rgba(0,0,0,.25)}.hero p{max-width:760px;margin:auto;font-size:clamp(1.1rem,2vw,1.42rem)}.hud{position:absolute;z-index:6;font-family:"Share Tech Mono";color:var(--gold);font-size:.78rem;text-shadow:0 0 10px rgba(245,197,24,.45);background:rgba(0,0,0,.25);padding:6px 8px;border-radius:8px;max-width:43vw;white-space:nowrap}.tl{top:96px;left:22px}.tr{top:96px;right:22px;text-align:right}.bl{bottom:24px;left:22px}.br{bottom:24px;right:22px;text-align:right}.lap{display:block;margin-top:6px;color:var(--red);font-size:1.15rem}.gridbg:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(232,0,29,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(232,0,29,.07) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(circle,black,transparent 72%);animation:grid 9s linear infinite}@keyframes grid{to{transform:translate(-72px,72px)}}.reveal{opacity:0;transform:translateY(70px);filter:blur(8px);transition:.75s}.reveal.visible{opacity:1;transform:none;filter:none}.card,.pricecard>div,.driver>div{padding:28px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.09);box-shadow:0 24px 70px rgba(0,0,0,.32);backdrop-filter:blur(12px)}.card:hover{transform:translateY(-10px);box-shadow:0 24px 60px rgba(232,0,29,.3)}.driver{padding:2px;border-radius:22px;background:linear-gradient(90deg,var(--red),var(--gold),var(--red));background-size:220% 220%;animation:border 2.8s linear infinite}@keyframes border{to{background-position:220% 50%}}.avatar{height:220px;margin-bottom:22px;border-radius:18px;background:linear-gradient(to top,rgba(0,0,0,.9),rgba(0,0,0,.1)),url("https://motorsportgames.com/wp-content/uploads/2024/12/1920x1080LMGT3_IntLMGT3_Int.jpg") center/cover;position:relative}.avatar:after{content:"GT3";position:absolute;bottom:14px;left:16px;font:900 3.2rem "Barlow Condensed";text-shadow:0 0 20px rgba(232,0,29,.8)}.bar{height:10px;margin:9px 0 18px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--gold));transition:1.25s}.visible .bar span{width:var(--w)}.stat{text-align:center}.stat strong{display:block;font-family:"Share Tech Mono";color:var(--gold);font-size:clamp(2rem,5vw,4rem)}.module h3:before{content:"▶ ";color:var(--red)}.car-showcase{height:420px;border-radius:26px;overflow:hidden;margin-bottom:80px;position:relative}.car-showcase img{width:100%;height:100%;object-fit:cover;filter:brightness(.45);transition:1s}.car-showcase:hover img{transform:scale(1.1)}.car-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,5,8,.98),rgba(5,5,8,.1));display:flex;flex-direction:column;justify-content:end;padding:36px}.car-overlay h3{font-size:4rem}.pricecard{padding:2px;border-radius:22px;background:linear-gradient(120deg,var(--red),transparent,var(--gold),transparent,var(--red));background-size:280% 280%;animation:price 3.5s linear infinite}.pricecard>div{height:100%}@keyframes price{to{background-position:280% 50%}}.price{font:900 5rem "Barlow Condensed";color:var(--gold);line-height:.9;margin:18px 0}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}.step{text-align:center;padding-top:10px}.num{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;background:#0a0a0f;border:1px solid var(--gold);color:var(--gold);font-family:"Share Tech Mono"}.faq{border-bottom:1px solid rgba(255,255,255,.1)}.faq button{width:100%;padding:24px 0;background:none;border:0;color:#fff;display:flex;justify-content:space-between;font:800 1.6rem "Barlow Condensed";text-align:left}.ans{max-height:0;overflow:hidden;opacity:0;transition:.45s}.ans.open{max-height:230px;opacity:1}.ans p{padding-bottom:24px}.contact{background:radial-gradient(circle at 70% 20%,rgba(232,0,29,.18),transparent 36%),#060609}.form{max-width:760px;margin:38px auto 0;display:grid;gap:16px}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}input,select,textarea{width:100%;min-height:56px;padding:15px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:#15151b!important;color:#fff!important;font:600 1.05rem Rajdhani;outline:none;appearance:none;-webkit-appearance:none}select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%)!important;background-position:calc(100% - 22px) 24px,calc(100% - 15px) 24px!important;background-size:7px 7px,7px 7px!important;background-repeat:no-repeat!important;padding-right:48px!important}option{background:#15151b!important;color:#fff!important}input::placeholder,textarea::placeholder{color:rgba(255,255,255,.65)}textarea{min-height:130px;resize:vertical}.radio{display:flex;gap:18px;align-items:center;background:rgba(255,255,255,.045);padding:14px 16px;border-radius:14px}.radio input{width:auto;min-height:auto;margin-right:6px;appearance:auto;-webkit-appearance:auto}.success{margin-top:38px;text-align:center;padding:48px 24px;border:1px solid rgba(245,197,24,.35);border-radius:22px;background:rgba(245,197,24,.06);color:var(--gold);font-size:1.45rem}footer{padding:52px clamp(20px,6vw,96px);border-top:1px solid var(--red);background:#050507}footer .container{display:flex;justify-content:space-between;gap:30px;align-items:center;flex-wrap:wrap}.foot{display:flex;gap:18px;flex-wrap:wrap}.foot a{color:var(--muted);text-decoration:none}
+@media(max-width:900px){section{padding:88px 18px!important}.hero{min-height:100svh;height:auto;padding:112px 18px 92px}.title{font-size:clamp(2.25rem,12vw,4rem);line-height:.92}p{font-size:1rem}.btn{width:100%;max-width:330px}.links{position:fixed;display:none;flex-direction:column;top:78px;left:18px;right:18px;padding:24px;background:rgba(10,10,15,.96);border:1px solid rgba(232,0,29,.35);border-radius:22px;z-index:50}.links.open{display:flex}.hamb{display:block}.g2,.g4,.timeline,.formgrid{grid-template-columns:1fr}.tr,.br{display:none}.tl{top:88px;left:14px}.bl{left:14px;bottom:14px}.hud{font-size:.62rem;padding:5px 6px;max-width:42vw}.lap{font-size:.95rem}.hero h1{font-size:clamp(3.15rem,19vw,5rem);line-height:.84}.hero p{font-size:.96rem;max-width:92vw}.road{height:30vh;bottom:-8%}.car-showcase{height:300px;margin-bottom:50px}.car-overlay{padding:22px}.car-overlay h3{font-size:2.45rem}.avatar{height:180px}.price{font-size:4rem}.radio{flex-wrap:wrap}footer{padding:42px 18px}footer .container{display:grid;grid-template-columns:1fr;align-items:start}}
+</style>
+<style>
+/* FAQ safe spacing fix */
+.faq{overflow:visible!important}
+.ans{overflow:hidden!important}
+section:has(.faq){
+  padding-bottom:150px!important;
+  overflow:visible!important;
+}
+section:has(.faq) .container{
+  padding-bottom:40px!important;
+}
+@media(max-width:900px){
+  section:has(.faq){
+    padding-top:90px!important;
+    padding-bottom:170px!important;
+  }
+  .faq button{
+    line-height:1.05!important;
+    gap:14px!important;
+  }
+  .ans.open{
+    max-height:320px!important;
+  }
+}
+</style>
+
+
+<style>
+/* Final cleanup fixes */
+.tr,.br{display:none!important}
+.hero{background:radial-gradient(circle at center,rgba(232,0,29,.22),#050507 60%)!important}
+.hero:before{background-color:#050507!important}
+.car-showcase{background:linear-gradient(135deg,#111,#260006,#111)!important}
+img{background:#050507;color:transparent}
+select,option{background:#15151b!important;color:#fff!important}
+input,textarea{color:#fff!important}
+select{min-height:56px!important}
+@media(max-width:900px){
+  .tl{top:88px!important;left:14px!important}
+  .bl{left:14px!important;bottom:14px!important}
+  .hud{font-size:.62rem!important;padding:5px 6px!important;max-width:42vw!important}
+}
+</style>
+
+
+<style>
+.beginner-badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:14px;
+  padding:8px 14px;
+  border:1px solid rgba(245,197,24,.45);
+  border-radius:999px;
+  background:rgba(245,197,24,.08);
+  color:#f5c518;
+  font:700 .85rem "Share Tech Mono",monospace;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  box-shadow:0 0 18px rgba(245,197,24,.18);
+}
+@media(max-width:900px){
+  .beginner-badge{font-size:.68rem;max-width:92vw;text-align:center}
+}
+</style>
+
+
+<style>
+.avatar{
+  background:
+    linear-gradient(to top,rgba(0,0,0,.9),rgba(0,0,0,.18)),
+    url("https://motorsportgames.com/wp-content/uploads/2024/12/1920x1080LMGT3_IntLMGT3_Int.jpg") center/cover no-repeat!important;
+  background-color:#050507!important;
+}
+.avatar:after{
+  content:"GT3"!important;
+}
+</style>
+
+
+<style>
+.discord-float{
+position:fixed;
+right:18px;
+bottom:24px;
+z-index:999;
+display:flex;
+align-items:center;
+gap:8px;line-height:1;
+padding:12px 16px;
+border-radius:999px;
+background:rgba(10,10,15,.92);
+border:1px solid rgba(245,197,24,.42);
+backdrop-filter:blur(10px);
+color:#f5f5f7;
+text-decoration:none;
+font:700 .9rem Rajdhani,sans-serif;
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+transition:.2s ease;
+}
+.discord-float:hover{
+transform:translateY(-3px);
+border-color:#e8001d;
+box-shadow:0 14px 40px rgba(232,0,29,.28);
+}
+.discord-float svg{
+color:#f5c518;
+flex-shrink:0;
+}
+@media(max-width:900px){
+.discord-float{
+right:12px;
+bottom:90px;
+padding:11px 13px;
+font-size:.82rem;
+}
+}
+</style>
+
+
+<style>
+.discord-float{
+  bottom:110px!important;
+  right:14px!important;
+  padding:8px 12px!important;
+  min-height:40px!important;
+  height:40px!important;
+  line-height:1!important;
+  border-radius:999px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:7px!important;
+  font-size:.82rem!important;
+  overflow:visible!important;
+}
+.discord-float svg{
+  width:14px!important;
+  height:14px!important;
+  display:block!important;
+  overflow:visible!important;
+}
+.discord-float span{
+  line-height:1!important;
+  display:block!important;
+}
+@media(max-width:900px){
+  .discord-float{
+    bottom:124px!important;
+    right:12px!important;
+    padding:8px 11px!important;
+    min-height:38px!important;
+    height:38px!important;
+    font-size:.78rem!important;
+  }
+  .discord-float svg{
+    width:13px!important;
+    height:13px!important;
+  }
+}
+</style>
+
+
+<style>
+.instagram-float{
+position:fixed;
+right:14px;
+bottom:174px;
+z-index:998;
+display:flex;
+align-items:center;
+gap:8px;
+padding:8px 12px;
+border-radius:999px;
+background:rgba(10,10,15,.92);
+border:1px solid rgba(232,0,29,.38);
+backdrop-filter:blur(10px);
+color:#f5f5f7;
+text-decoration:none;
+font:700 .82rem Rajdhani,sans-serif;
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+transition:.2s ease;
+}
+.instagram-float:hover{
+transform:translateY(-3px);
+border-color:#f5c518;
+box-shadow:0 14px 40px rgba(245,197,24,.22);
+}
+.instagram-float svg{
+width:14px;
+height:14px;
+display:block;
+color:#e8001d;
+}
+@media(max-width:900px){
+.instagram-float{
+bottom:186px;
+right:12px;
+padding:8px 11px;
+font-size:.78rem;
+}
+}
+</style>
+
+</head><body>
+<nav class=nav id=nav><a class=logo href=#home>APEX <span>COACH</span></a><button class=hamb id=hamb>☰</button><div class=links id=links><a href=#home data-k=home>Home</a><a href=#about data-k=about>About</a><a href=#coaching data-k=coach>Coaching</a><a href=#pricing data-k=pricing>Pricing</a><a href=#contact data-k=book>Book a Session</a><button class=lang id=lang>🇬🇧 EN 🇫🇷 FR</button></div></nav>
+<section id=home class=hero><div class=speed></div><div class=road></div><div class="hud tl">SYS:ONLINE<br>GAME:LMU+RF2</div><div class="hud bl">LIVE LAP TIMER<span class=lap id=lap>00:00.000</span></div><div class="hero-content reveal"><div class="beginner-badge">Built for beginners / Pensé pour les débutants</div><span class=label data-k=heroL>BEGINNER-FRIENDLY • GT3 • LE MANS ULTIMATE & RFACTOR 2</span><h1 data-k=heroT>STOP BEING SLOW.</h1><p data-k=heroS>GT3 sim racing coaching made for beginners — build clean habits, consistency, and confidence on Le Mans Ultimate and rFactor 2.</p><div class=btns><a class=btn href=#contact data-k=cta>Book Coaching</a><a class="btn alt" href=#pricing data-k=cta2>View Services</a></div></div></section>
+<section id=about class=gridbg><div class=container><div class="grid g2 reveal"><div><span class=label data-k=aboutL>ABOUT THE COACH</span><h2 class=title data-k=aboutT>Engineer your pace. Delete your bad habits.</h2><p data-k=aboutS>APEX COACH is a bilingual GT3 sim racing coaching service built especially for beginners and early-intermediate drivers who want structured progress, not random laps.</p></div><div class=driver><div><div class=avatar></div><div class=mono>Trail braking</div><div class=bar><span style="--w:92%"></span></div><div class=mono>Consistency</div><div class=bar><span style="--w:95%"></span></div><div class=mono>Race pace</div><div class=bar><span style="--w:89%"></span></div></div></div></div></div></section>
+<section class=gridbg><div class="container reveal"><div class=car-showcase><img src="https://lemansultimate.com/wp-content/uploads/2025/02/1920x1080Porsche_3.jpg"><div class=car-overlay><span class=label>GT3 COACHING MODE</span><h3>FEEL THE CAR.</h3><p>Coaching built around cleaner braking, better corner exits, consistency and real race pace.</p></div></div><span class=label data-k=statsL>HOW A SESSION WORKS</span><h2 class=title data-k=statsT>Build speed with cleaner habits.</h2><div class="grid g4">
+<div class="card stat"><strong>01</strong><p>Do 3 laps around the track you want to be faster at.</p></div>
+<div class="card stat"><strong>02</strong><p>Talk about what will make you faster.</p></div>
+<div class="card stat"><strong>03</strong><p>Adjust traction control, brake bias and ABS to your liking.</p></div>
+<div class="card stat"><strong>04</strong><p>Go back on track and improve your lap times and consistency.</p></div>
+</div></div></div></section>
+<section id=coaching class=gridbg><div class="container reveal"><span class=label data-k=modsL>COACHING MODULES</span><h2 class=title data-k=modsT>No fluff. Just pace.</h2><div class="grid g4"><div class="card module"><h3>Braking & Rotation</h3><p>Brake later, release cleaner, and rotate the car without overdriving it.</p></div><div class="card module"><h3>Consistency</h3><p>Stop doing one good lap followed by three messy ones.</p></div><div class="card module"><h3>Corner Confidence</h3><p>Know exactly where to brake, turn in, and get back on throttle.</p></div><div class="card module"><h3>Race Pace Building</h3><p>Build speed you can repeat across a full stint, not just one lucky lap.</p></div></div></div></section>
+<section class=gridbg><div class="container reveal"><span class=label data-k=processL>THE PROCESS</span><h2 class=title data-k=processT>From messy laps to clean execution.</h2><div class=timeline><div class=step><div class=num>01</div><h3>Send your goal</h3><p>Tell us your game, car, track and level.</p></div><div class=step><div class=num>02</div><h3>Drive together</h3><p>Live Discord coaching.</p></div><div class=step><div class=num>03</div><h3>Build clean pace</h3><p>We focus on the habits that make you faster every lap.</p></div></div></div></section>
+<section id=pricing class=gridbg><div class="container reveal"><span class=label data-k=priceL>PRICING</span><h2 class=title data-k=priceT>Simple. Transparent. Fast.</h2><div class="grid g2"><div class=pricecard><div><h3 data-k=lesson>1 Hour Lesson</h3><div class=price>£30</div><p data-k=lessonB>Live 1-on-1 coaching on track via Discord. Payment before the session.</p><a href=#contact class=btn data-k=choose>Choose This</a></div></div><div class=pricecard><div><h3 data-k=review>Lap Review</h3><div class=price>£10</div><p data-k=reviewB>Send a video and receive a detailed written analysis. Payment before the review.</p><a href=#contact class=btn data-k=choose>Choose This</a></div></div></div></div></section>
+<section class=gridbg><div class="container reveal"><span class=label data-k=faqL>FAQ</span><h2 class=title data-k=faqT>Questions before lights out?</h2><div class=faq><button data-k=faq1q>Do I need to be fast already?<span>+</span></button><div class=ans><p data-k=faq1a>No. Coaching is for anyone who wants to understand why they are losing time.</p></div></div><div class=faq><button data-k=faq2q>Which games do you coach?<span>+</span></button><div class=ans><p data-k=faq2a>Le Mans Ultimate and rFactor 2, focused on GT3 driving.</p></div></div><div class=faq><button data-k=faq3q>Can I be coached in French?<span>+</span></button><div class=ans><p data-k=faq3a>Of course. Fully bilingual — English or French, your choice.</p></div></div></div></section>
+
+<section class=gridbg>
+<div class="container reveal">
+<span class=label data-k=processBookL>BOOKING PROCESS</span>
+<h2 class=title data-k=processBookT>How a coaching session works.</h2>
+
+<div class="grid g4">
+<div class="card stat">
+<strong>01</strong>
+<p data-k=step1>To submit the booking form, you will first need to complete the payment.</p>
+</div>
+
+<div class="card stat">
+<strong>02</strong>
+<p data-k=step2>We receive your form, review your request and contact you directly.</p>
+</div>
+
+<div class="card stat">
+<strong>03</strong>
+<p data-k=step3>We confirm the coaching date and time together after the form submission.</p>
+</div>
+
+<div class="card stat">
+<strong>04</strong>
+<p data-k=step4>You join the private Discord call and start the coaching session. A Discord account is required.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id=contact class=contact><div class="container reveal"><span class=label data-k=contactL>GET STARTED</span><h2 class=title style=text-align:center data-k=contactT>Your fastest lap is one session away.</h2><p style="max-width:720px;margin:0 auto;text-align:center" data-k=contactS>Fill in the form and We'll get back to you within 48 hours.</p><form class=form id=form action="https://formsubmit.co/felixwoutsracing@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New Apex Coach booking request">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table"><div class=formgrid><input required name="name" placeholder="Name"><input required type="email" name="email" placeholder="Email"></div><div class=radio><span>Language:</span><label><input name="language" value="EN" type="radio" checked> EN</label><label><input name="language" value="FR" type="radio"> FR</label></div><div class=formgrid><select required name="game"><option value="">Game</option><option>LMU</option><option>rFactor 2</option><option>Both</option></select><select required name="level"><option value="">Level</option><option>Beginner</option><option>Some Experience</option><option>Intermediate</option></select></div><div class=formgrid><input name="circuit" placeholder="Circuit / Track"><input name="gt3_car" placeholder="GT3 car you want to drive"></div><select required name="service"><option value="">Service</option><option>1 Hour Lesson £30</option><option>Lap Review £10</option></select><textarea name="message" placeholder="Message"></textarea><button class=btn>Send It →</button></form><p id=ok class=success style=display:none>✅ Message received. We'll be in touch within 48 hours. Get ready to go faster.</p></div></section>
+<footer><div class=container><div><div class=logo>APEX <span>COACH</span></div><p data-k=foot>Elevate your sim racing.</p></div><div class=foot><a href=#home>Home</a><a href=#about>About</a><a href=#coaching>Coaching</a><a href=#pricing>Pricing</a></div><div class=mono>© 2025 Apex Coach.<br><span data-k=micro>Built for those who refuse to be slow.</span></div></div></footer>
+<script>
+const T={en:{home:'Home',about:'About',coach:'Coaching',pricing:'Pricing',book:'Book a Session',heroL:'BEGINNER-FRIENDLY • GT3 • LE MANS ULTIMATE & RFACTOR 2',heroT:'STOP BEING SLOW.',heroS:'GT3 sim racing coaching made for beginners — build clean habits, consistency, and confidence on Le Mans Ultimate and rFactor 2.',cta:'Book Coaching',cta2:'View Services',aboutL:'ABOUT THE COACH',aboutT:'Engineer your pace. Delete your bad habits.',aboutS:'APEX COACH is a bilingual GT3 sim racing coaching service built especially for beginners and early-intermediate drivers who want structured progress, not random laps.',statsL:'HOW A SESSION WORKS',statsT:'Build speed with cleaner habits.',drivers:'Beginner-friendly',tele:'Sessions completed',conf:'Clean habits',games:'LMU + rF2',modsL:'COACHING MODULES',modsT:'No fluff. Just pace.',processL:'THE PROCESS',processT:'From messy laps to clean execution.',priceL:'PRICING',priceT:'Simple. Transparent. Fast.',lesson:'1 Hour Lesson',lessonB:'Live 1-on-1 coaching on track via Discord. Payment before the session.',review:'Lap Review',reviewB:'Send a video and receive a detailed written analysis. Payment before the review.',choose:'Choose This',faqL:'FAQ',faqT:'Questions before lights out?',contactL:'GET STARTED',contactT:'Your fastest lap is one session away.',contactS:"Fill in the form and We'll get back to you within 48 hours.",foot:'Elevate your sim racing.',micro:'Built for those who refuse to be slow.',
+processBookL:'BOOKING PROCESS',
+processBookT:'How a coaching session works.',
+step1:'To submit the booking form, you will first need to complete the payment.',
+step2:'We receive your form, review your request and contact you directly.',
+step3:'We confirm the coaching date and time together after the form submission.',
+step4:'You join the private Discord call and start the coaching session. A Discord account is required.',
+
+faq1q:'Do I need to be fast already?',
+faq1a:'No. Coaching is for anyone who wants to understand why they are losing time.',
+faq2q:'Which games do you coach?',
+faq2a:'Le Mans Ultimate and rFactor 2, focused on GT3 driving.',
+faq3q:'Can I be coached in French?',
+faq3a:'Of course. Fully bilingual — English or French, your choice.',
+},fr:{home:'Accueil',about:'À Propos',coach:'Coaching',pricing:'Tarifs',book:'Réserver',heroL:'DÉBUTANT-FRIENDLY • GT3 • LE MANS ULTIMATE & RFACTOR 2',heroT:"ARRÊTEZ D'ÊTRE LENT.",heroS:'Du coaching sim racing GT3 pensé pour les débutants, afin de construire de bonnes bases, de la régularité et de la confiance — sur Le Mans Ultimate et rFactor 2.',cta:'Réserver',cta2:'Voir les services',aboutL:'À PROPOS DU COACH',aboutT:'Construisez votre rythme. Supprimez vos mauvaises habitudes.',aboutS:'APEX COACH est un service bilingue de coaching sim racing GT3 spécialement pensé pour les débutants et pilotes early-intermediate qui veulent progresser avec méthode.',statsL:'HUD PERFORMANCE',statsT:'Construit autour de progrès mesurables.',drivers:'Débutant-friendly',tele:'Sessions réalisées',conf:'Bonnes habitudes',games:'LMU + rF2',modsL:'MODULES COACHING',modsT:'Pas de blabla. Juste du rythme.',processL:'LE PROCESS',processT:'Des tours brouillons à une exécution propre.',priceL:'TARIFS',priceT:'Simple. Transparent. Rapide.',lesson:'Session 1 heure',lessonB:'Coaching live 1-contre-1 sur piste via Discord.',review:'Review de tour',reviewB:'Envoyez une vidéo et recevez une analyse écrite détaillée.',choose:'Choisir',faqL:'FAQ',faqT:'Questions avant le départ ?',contactL:'COMMENCER',contactT:'Votre progression commence dès la première session.',contactS:'Remplissez le formulaire et nous vous répondrons sous 48h.',foot:'Élevez votre sim racing.',micro:"Conçu pour ceux qui refusent d'être lents.",
+processBookL:'PROCESSUS DE RÉSERVATION',
+processBookT:'Comment fonctionne une session de coaching.',
+step1:'Pour envoyer le formulaire de réservation, vous devrez d’abord effectuer le paiement.',
+step2:'Nous recevons votre formulaire, analysons votre demande et vous contactons directement.',
+step3:'Nous confirmons ensemble la date et l’heure de la session après l’envoi du formulaire.',
+step4:'Vous rejoignez ensuite l’appel Discord privé pour commencer la session. Un compte Discord est requis.',
+
+faq1q:'Dois-je déjà être rapide ?',
+faq1a:'Non. Le coaching est pensé pour les débutants et les pilotes qui veulent comprendre pourquoi ils perdent du temps.',
+faq2q:'Quels jeux sont coachés ?',
+faq2a:'Le Mans Ultimate et rFactor 2, avec un focus GT3.',
+faq3q:'Puis-je être coaché en français ?',
+faq3a:'Bien sûr. Coaching entièrement bilingue — français ou anglais.',
+}};let lang='en';document.getElementById('lang').onclick=()=>{lang=lang==='en'?'fr':'en';document.querySelectorAll('[data-k]').forEach(e=>e.textContent=T[lang][e.dataset.k])};document.getElementById('hamb').onclick=()=>document.getElementById('links').classList.toggle('open');document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>document.getElementById('links').classList.remove('open'));addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('on',scrollY>40));let start=performance.now();function timer(){let e=performance.now()-start;document.getElementById('lap').textContent=`${String(Math.floor(e/60000)).padStart(2,'0')}:${String(Math.floor(e/1000)%60).padStart(2,'0')}.${String(Math.floor(e%1000)).padStart(3,'0')}`;requestAnimationFrame(timer)}timer();let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');e.target.querySelectorAll('.count').forEach(c=>{let to=+c.dataset.to,s=performance.now();function tick(n){let p=Math.min((n-s)/1200,1);c.textContent=Math.floor(to*(1-Math.pow(1-p,3)))+(to===37?'%':'+');if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick)})}}),{threshold:.16});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));document.querySelectorAll('.faq button').forEach(b=>b.onclick=()=>{let a=b.nextElementSibling;a.classList.toggle('open');b.querySelector('span').textContent=a.classList.contains('open')?'−':'+'});
+</script>
+<a class="discord-float" href="https://discord.gg/y95uMkkSK" target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+<path d="M20.317 4.369A19.791 19.791 0 0 0 15.885 3c-.191.328-.403.775-.552 1.124a18.27 18.27 0 0 0-5.333 0A11.41 11.41 0 0 0 9.448 3a19.736 19.736 0 0 0-4.433 1.369C2.218 8.551 1.533 12.63 1.876 16.65a19.9 19.9 0 0 0 5.993 3.047c.483-.648.913-1.333 1.283-2.053-.706-.267-1.38-.596-2.02-.98.17-.124.336-.253.497-.386 3.897 1.833 8.117 1.833 11.968 0 .162.133.328.262.498.386-.64.385-1.316.714-2.023.981.37.72.8 1.405 1.284 2.053a19.86 19.86 0 0 0 5.995-3.047c.402-4.659-.685-8.701-3.034-12.281Z"/>
+</svg>
+<span>Join Discord</span>
+</a>
+
+
+<a class="instagram-float" href="https://www.instagram.com/apex_coach_official/" target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24" fill="currentColor">
+<path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm8.88 1.12a.88.88 0 1 1 0 1.76.88.88 0 0 1 0-1.76ZM12 6.5A5.5 5.5 0 1 1 6.5 12 5.5 5.5 0 0 1 12 6.5Zm0 1.5A4 4 0 1 0 16 12a4 4 0 0 0-4-4Z"/>
+</svg>
+<span>Instagram</span>
+</a>
+
+</body></html>
